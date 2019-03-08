@@ -1,0 +1,1 @@
+https://kay.tmit.bme.hu/~kovacsg/peoplecounting/DJI_0554_0.png
